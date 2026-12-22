@@ -14,7 +14,7 @@
     /> -->
     <img
       alt="nosibbiswas22's GitHub profile"
-      src="/images/solar-orbits.svg"
+      src="/images/solar-orbits-sanitize.svg"
     />
   </picture>
 </div>
