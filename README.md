@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <source
+    <!-- <source
       media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/nosibbiswas22/nosibbiswas22/gh-ascii-output/dark_mode.svg"
     />
@@ -11,6 +11,10 @@
     <img
       alt="nosibbiswas22's GitHub profile"
       src="https://raw.githubusercontent.com/nosibbiswas22/nosibbiswas22/gh-ascii-output/dark_mode.svg"
+    /> -->
+    <img
+      alt="nosibbiswas22's GitHub profile"
+      src="/images/solar-orbits.svg"
     />
   </picture>
 </div>
